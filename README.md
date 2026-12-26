@@ -1,74 +1,53 @@
-# Harsh Verma&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Hello_Big.gif" width="30px">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme/hero-dark.svg">
+  <img src="readme/hero-light.svg" width="100%" alt="Harsh Verma. I design it, then I build it.">
+</picture>
 
-<h1 align="center"> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> **Hello world!** &nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px"> </h1>
+I'm a senior product designer who writes the code too. I trained as an engineer and moved into design, so I can take a product from the first sketch to the server it runs on.
 
-<img align="right" alt="PC GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/PC.gif" width="190" />
+I run **[Skillhancer Labs](https://skillhancer.com)**, where we build websites, apps and software for businesses. Before that I worked in learner success at Simplilearn and on IoT projects at Carrier.
 
-<p>
-  <em>
-    I am a graduate .  
-     A budding <b>Software Developer</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="30px"> . I can <b>quickly learn and master new technologies</b>&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Designer.gif" width="36px"> .
-    I am seeking for an opportunity to work in a challenging environment to prove my skills and utilize this <b>opportunity</b>
-     to work in a <b>challenging environment</b>,to prove my <b>skills</b><img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif" width="18px"> and <b>utilize</b> my knowledge <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Medal.gif" width="20px"> .
-  </em>  
-</p>
+### Live now
 
-<br>
+| Product | What it does |
+| :-- | :-- |
+| **[Skillhancer Labs](https://skillhancer.com)** | The company's home: services, courses, a community and internships. |
+| **[Skillhancer Platform](https://platform.skillhancer.com)** | Register a company, order a website or an app, and follow every step of the work from one account. |
+| **[Skillhancer Jobs](https://jobs.skillhancer.com)** | New engineering openings from 35+ company career pages, ranked against your skills. Free for students. |
 
--  I’m *currently* **sleeping** 😴 or *working* on my **laptop** 👨‍💻
--  I’m currently working with Block-Chain and WEB 3.0 Technologies 💪.
--  I’m looking to collaborate on a startup project which is in the making....
-- <img alt="GIF" src="https://img.icons8.com/external-wanicon-lineal-color-wanicon/64/000000/external-cryptocurrency-digital-currency-wanicon-lineal-color-wanicon.png" width="20vw" /> Ask me about Block-Chain🥈 and Crypto-Currency🪙......
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" width="20vw" /> **Pronouns:** [*He/Him*](https://pronoun.is/he)🧔
-- **Fun fact:** My *smartness*💡 lies in my *laziness*😴
-  
-![Harsh](https://metrics.lecoq.io/harshvermagithub?template=classic&base.header=0&base.activity=0&base.community=0&base.repositories=0&base.metadata=0&isocalendar=1&isocalendar.duration=half-year&config.timezone=Asia%2FCalcutta)
-  
-<hr>
+All three share one design system, and it comes in six looks. Press the palette button on [skillhancer.com](https://skillhancer.com) to try them.
 
-  <h1>Connect With Me❣️ </h1>
+### What I work with
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshvermaig/) [![Whatsapp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=918101124517&text=Hey...) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harsh48verma48@gmail.com) [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-verma-7308001ab/) [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/harsh__verma) [![Website](http://ForTheBadge.com/images/badges/built-with-love.svg)](https://harshvermagithub.github.io/profile/#) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100006569229794)
+**I design it with**
 
+![Figma](https://img.shields.io/badge/Figma-2563EB?style=for-the-badge&logo=figma&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-2563EB?style=for-the-badge&logo=framer&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-2563EB?style=for-the-badge)
+![Illustrator](https://img.shields.io/badge/Illustrator-2563EB?style=for-the-badge)
+![After Effects](https://img.shields.io/badge/After_Effects-2563EB?style=for-the-badge)
 
-</div>
+**Then I build it with**
 
-<hr>
+![TypeScript](https://img.shields.io/badge/TypeScript-FFB01F?style=for-the-badge&logo=typescript&logoColor=2A1400)
+![React](https://img.shields.io/badge/React-FFB01F?style=for-the-badge&logo=react&logoColor=2A1400)
+![Next.js](https://img.shields.io/badge/Next.js-FFB01F?style=for-the-badge&logo=nextdotjs&logoColor=2A1400)
+![React Native](https://img.shields.io/badge/React_Native-FFB01F?style=for-the-badge&logo=expo&logoColor=2A1400)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FFB01F?style=for-the-badge&logo=tailwindcss&logoColor=2A1400)
+![Node.js](https://img.shields.io/badge/Node.js-FFB01F?style=for-the-badge&logo=nodedotjs&logoColor=2A1400)
+![Python](https://img.shields.io/badge/Python-FFB01F?style=for-the-badge&logo=python&logoColor=2A1400)
+![Supabase](https://img.shields.io/badge/Supabase-FFB01F?style=for-the-badge&logo=supabase&logoColor=2A1400)
+![SQLite](https://img.shields.io/badge/SQLite-FFB01F?style=for-the-badge&logo=sqlite&logoColor=2A1400)
+![Docker](https://img.shields.io/badge/Docker-FFB01F?style=for-the-badge&logo=docker&logoColor=2A1400)
+![Claude Code](https://img.shields.io/badge/Claude_Code-FFB01F?style=for-the-badge&logo=claude&logoColor=2A1400)
 
-<div align="center">
-  <h1>Tech Skills :computer: </h1>
+### Say hello
 
-<a target="_blank" href="https://docs.microsoft.com/en-us/cpp/c-language/?view=msvc-170"><img src="https://icongr.am/devicon/c-original.svg?size=46&color=563d7c" title="C"></a> <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://icongr.am/devicon/html5-original.svg?size=43&color=563d7c" title="HTML"></a> <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://icongr.am/devicon/css3-original.svg?size=43&color=563d7c" title="CSS"></a> <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://icongr.am/devicon/javascript-original.svg?size=43&color=563d7c" title="JavaScript"></a> <a target="_blank" href="https://git-scm.com/doc"><img src="https://icongr.am/devicon/git-original.svg?size=43&color=563d7c" title="Git"></a> <a target="_blank" href="https://reactjs.org/"><img src="https://icongr.am/devicon/react-original.svg?size=43&color=563d7c" title="React"></a> <a target="_blank" href="https://docs.github.com/en"><img src="https://icongr.am/octicons/mark-github.svg?size=43&color=949494" title="GitHub"></a> <a target="_blank" href="https://nodejs.org/en/"><img src="https://icongr.am/devicon/nodejs-original.svg?size=43&color=563d7c" title="Node.js"></a> <a target="_blank" href="https://www.python.org/"><img src="https://icongr.am/devicon/python-original.svg?size=43&color=563d7c" title="Python"></a> <a target="_blank" href="https://www.mongodb.com/"><img src="https://icongr.am/devicon/mongodb-original.svg?size=43&color=563d7c" title="MongoDB"></a> <a target="_blank" href="https://firebase.google.com/"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" height="43" width="43" title="Firebase" /></a> <a target="_blank" href="https://www.typescriptlang.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="43" width="43" title="Typescript" /></a>
+Have something to build? [Start a project](https://skillhancer.com/start), or write to me.
 
-<!--  ![B](https://icongr.am/devicon/html5-original.svg?size=55&color=563d7c) ![B](https://icongr.am/devicon/css3-original.svg?size=55&color=563d7c) ![B](https://icongr.am/devicon/javascript-original.svg?size=55&color=563d7c)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge)](https://www.linkedin.com/in/harshvermaintech)
+[![Email](https://img.shields.io/badge/Email-FFB01F?style=for-the-badge)](mailto:harshvermaintech@gmail.com)
+[![X](https://img.shields.io/badge/X-2563EB?style=for-the-badge)](https://x.com/harsh__verma)
+[![Instagram](https://img.shields.io/badge/Instagram-FFB01F?style=for-the-badge)](https://www.instagram.com/harshvermaig/)
 
-![B](https://icongr.am/devicon/git-original.svg?size=55&color=563d7c) ![B](https://icongr.am/devicon/react-original.svg?size=55&color=563d7c) ![B](https://icongr.am/octicons/mark-github.svg?size=55&color=949494)
-
- ![B](https://icongr.am/devicon/nodejs-original.svg?size=55&color=563d7c) ![B](https://icongr.am/devicon/python-original.svg?size=55&color=563d7c) ![B](https://icongr.am/devicon/mongodb-original.svg?size=55&color=563d7c) -->
-
-</div>
-
-<hr>
-
-<div align="center">
-  <h1>GitHub Statistics :bar_chart: </h1>
-
-<img src="https://komarev.com/ghpvc/?username=harshvermagithub" alt="harshvermagithub" />
-<br><br>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshvermagithub&theme=merko&layout=compact">
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=harshvermagithub&theme=merko&show_icons=true&count_private=true">
-    </td>
-  </tr>
-</table>
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harshvermagithub&theme=merko&layout=compact)](https://github.com/harshvermagithub/harshvermagithub.git) ![Harsh's github stats](https://github-readme-stats.vercel.app/api?username=harshvermagithub&theme=merko&show_icons=true&count_private=true) -->
-
-[![Harsh's github activity graph](https://activity-graph.herokuapp.com/graph?username=harshvermagithub&theme=rogue)](https://github.com/harshvermagithub)
-
-</div>
+<sub>Bengaluru, India · he/him · Fun fact, still true: my smartness lies in my laziness.</sub>
