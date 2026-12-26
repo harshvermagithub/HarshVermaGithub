@@ -5,17 +5,6 @@
 
 I'm a senior product designer who writes the code too. I trained as an engineer and moved into design, so I can take a product from the first sketch to the server it runs on.
 
-I run **[Skillhancer Labs](https://skillhancer.com)**, where we build websites, apps and software for businesses. Before that I worked in learner success at Simplilearn and on IoT projects at Carrier.
-
-### Live now
-
-| Product | What it does |
-| :-- | :-- |
-| **[Skillhancer Labs](https://skillhancer.com)** | The company's home: services, courses, a community and internships. |
-| **[Skillhancer Platform](https://platform.skillhancer.com)** | Register a company, order a website or an app, and follow every step of the work from one account. |
-| **[Skillhancer Jobs](https://jobs.skillhancer.com)** | New engineering openings from 35+ company career pages, ranked against your skills. Free for students. |
-
-All three share one design system, and it comes in six looks. Press the palette button on [skillhancer.com](https://skillhancer.com) to try them.
 
 ### What I work with
 
